@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/interactive-graph/static/css/main.0fe98b54.css",
+    "main.js": "/interactive-graph/static/js/main.999625db.js",
+    "index.html": "/interactive-graph/index.html",
+    "main.0fe98b54.css.map": "/interactive-graph/static/css/main.0fe98b54.css.map",
+    "main.999625db.js.map": "/interactive-graph/static/js/main.999625db.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0fe98b54.css",
+    "static/js/main.999625db.js"
+  ]
+}
